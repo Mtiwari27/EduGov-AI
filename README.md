@@ -77,7 +77,7 @@ Follow these steps to run EduGov-AI locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EduGov-AI.git
+git clone https://github.com/MTiwari27/EduGov-AI.git
 ```
 
 ### 2. Navigate to the Project Directory
